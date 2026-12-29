@@ -1,0 +1,11 @@
+def calculation(n):
+    if n == '+':
+        a = int(input("Enter first number:"))
+        b = int(input("Enter second number:"))
+        c = a+b
+        print("Solution:",c)
+    elif n == '*':
+        a = int(input("Enter first number:"))
+        b = int(input("Enter second number:"))
+        c = a*b
+        print("Solution:",c)
